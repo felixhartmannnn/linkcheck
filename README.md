@@ -59,9 +59,9 @@ linkcheck/
     test_linkcheck.py
 ```
 
-## Tags
+## Topics
 
-markdown, documentation, link-checker, ci, developer-tools, python, cli
+cli, python, markdown, documentation, link-checker, ci, developer-tools
 
 ## Repository
 

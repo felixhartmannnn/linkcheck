@@ -6,7 +6,7 @@ import argparse
 import sys
 from pathlib import Path
 
-from linkcheck import BrokenLink, check_tree, find_markdown_files
+from linkcheck import check_tree, find_markdown_files
 
 
 def build_parser() -> argparse.ArgumentParser:
